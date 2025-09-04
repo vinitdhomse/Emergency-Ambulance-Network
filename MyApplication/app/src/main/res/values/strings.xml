@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">MediRush</string>
+    <string name="map_key" translatable="false">AIzaSyAfJCDYO5r_qBIHzLoaJZ77oe3CoLPRV7k</string>
+    <string name="cpr">" How to perform : \n
+                    1.Start Chest Compressions Place both hands in the center of the chest.Push hard and fast:\n
+                  Depth: 2 inches (5 cm) Speed: 100–120 compressions per minute Let the chest rise fully after each push.\n
+             2.Give Rescue Breaths (If Trained) After 30 compressions: Tilt the head back and lift the chin. Pinch the nose shut. Give 2 breaths (watch the chest rise).\n
+           3. Repeat Continue 30 compressions + 2 breaths. Don’t stop until: The person starts breathing Help arrives You’re too tired to continue"</string>
+    <string name="bleeding">"Expose the Wound \n
+Carefully remove or cut clothing to see the bleeding site clearly. Avoid unnecessary disturbance to the wound.\n
+        Apply Direct Pressure
+ \n Use a clean cloth, sterile dressing, or your hand if nothing else is available.
+
+ \n Press firmly and continuously on the bleeding site to stop blood flow. \n Maintain Pressure
+ Do not remove the cloth or dressing if it becomes soaked.
+
+ Instead, add more cloths or dressings on top and keep pressing. \n
+        Elevate the Injured Limb \n
+If possible, raise the bleeding limb above the heart level to reduce blood flow."</string>
+    <string name="shocks">"Lay the Person Down Keep them flat on their back.
+        If possible, raise their legs about 12 inches (30 cm) to improve blood flow.\n Keep Them Warm Cover with a blanket or clothing to maintain body heat.
+         \n Keep Them Calm and Comfortable \n Reassure the person. \n Avoid giving food or drink. \n Monitor Their Condition
+         \n Watch breathing and responsiveness.\n Be ready to perform CPR if breathing stops.\n Do Not Move Them Unless Necessary
+        \n Only move if there’s immediate danger"</string>
+    <string name="move">"When to Move:
+\n Immediate danger exists, such as:
+
+Fire or risk of explosion
+
+Risk of drowning (e.g., vehicle in water)
+
+Unsafe location (e.g., busy road)
+
+
+\n How to Move Safely:
+1.Keep the Head, Neck, and Spine Aligned
+
+Avoid twisting or bending the spine.
+
+2.Use the “Log Roll” Technique (if trained)
+
+Roll the person as one unit while supporting head and neck.
+
+3.Get Help if Possible
+
+Moving with more people reduces injury risk.
+
+4.Move Slowly and Carefully
+
+Avoid sudden jerks or movements."</string>
+</resources>
